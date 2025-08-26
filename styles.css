@@ -1,0 +1,105 @@
+/* Estilos básicos para la página */
+body {
+    font-family: sans-serif;
+    line-height: 1.6;
+    margin: 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+.example-box {
+    border: 1px solid #ddd;
+    padding: 15px;
+    background-color: #f9f9f9;
+}
+
+/* --- Selectores de Atributo --- */
+/* Selecciona todos los enlaces que contienen ".com" en su href */
+a[href*=".com"] {
+    color: green;
+    font-weight: bold;
+}
+
+/* Selecciona todos los enlaces que terminan con ".pdf" */
+a[href$=".pdf"] {
+    background-color: yellow;
+}
+
+/* --- Pseudoclases --- */
+/* Cambia el color del enlace al pasar el cursor por encima */
+a:hover {
+    color: red;
+    text-decoration: underline;
+}
+
+/* Cambia el color de fondo del botón al hacer clic */
+button:active {
+    background-color: darkgray;
+    color: white;
+}
+
+/* Agrega un borde azul al campo de texto cuando tiene el foco */
+input:focus {
+    outline: 2px solid blue;
+}
+
+/* Estiliza el primer elemento de la lista */
+li:first-child {
+    font-weight: bold;
+    color: purple;
+}
+
+/* --- Pseudoelementos --- */
+/* Agrega contenido antes del párrafo */
+.before-after::before {
+    content: "« ";
+    font-style: italic;
+    color: #555;
+}
+
+/* Agrega contenido después del párrafo */
+.before-after::after {
+    content: " »";
+    font-style: italic;
+    color: #555;
+}
+
+/* Estiliza la primera línea del párrafo */
+.first-line-letter::first-line {
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+/* Estiliza la primera letra del párrafo */
+.first-line-letter::first-letter {
+    font-size: 2em;
+    color: #007bff;
+}
+
+/* Estiliza el texto del placeholder */
+input::placeholder {
+    font-style: italic;
+    color: #aaa;
+}
+
+/* --- Combinadores --- */
+/* Selecciona todos los párrafos dentro de un div con la clase "combinadores" */
+.combinadores p {
+    background-color: lightblue;
+    padding: 5px;
+    border-radius: 3px;
+}
+
+/* Selecciona el párrafo que está inmediatamente después de un h3 */
+h3 + p {
+    font-style: italic;
+    color: red;
+}
+
+/* Selecciona todos los párrafos que son hermanos de un h3 y lo siguen */
+h3 ~ p {
+    border-top: 1px dashed #ccc;
+    padding-top: 10px;
+}
